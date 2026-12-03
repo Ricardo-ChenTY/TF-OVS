@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+.claude/
+
+# Local environments
+.venv/
+.venv-*/
+.conda/
+env/
+venv/
+
+# Local datasets, model assets and experiment outputs
+data/
+runs/
+weights/
+datasets/
+checkpoints/
+outputs/
+work_dirs/
+external/
+third_party/
+configs/local_paths.yaml
+configs/e4/paths.local.json
+
+# Large model/data files
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+*.sqlite
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.bak
+
+# OS/editor
+.git/
+.gitmeta/
+gitdir_test/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
